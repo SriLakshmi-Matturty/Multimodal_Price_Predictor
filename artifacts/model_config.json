@@ -1,0 +1,13 @@
+{
+  "best_validation_smape": 46.96486983885805,
+  "text_embedding_dim": 1024,
+  "image_embedding_dim": 768,
+  "structured_dim": 21,
+  "retrieval_feature_dim": 6,
+  "hidden_dim": 256,
+  "retrieval_k": 10,
+  "retrieval_text_weight": 0.6,
+  "retrieval_image_weight": 0.4,
+  "target_transform": "log1p(price)",
+  "prediction_transform": "expm1(log_price)"
+}
