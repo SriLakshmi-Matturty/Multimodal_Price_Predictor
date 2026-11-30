@@ -1,0 +1,12 @@
+numpy
+pandas
+joblib
+faiss-cpu
+requests
+Pillow
+torch
+scikit-learn
+sentence-transformers
+transformers
+torchvision
+streamlit
